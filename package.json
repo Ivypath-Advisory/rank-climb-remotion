@@ -1,0 +1,23 @@
+{
+  "name": "rank-climb-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion recreation of a 3D leaderboard rank-climb motion clip",
+  "scripts": {
+    "dev": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "still": "remotion still RankClimb out/still.png --frame=130",
+    "render": "remotion render RankClimb out/rank-climb.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}
